@@ -1758,8 +1758,7 @@ def attach_to_bone(obj, armature, bone_index):
 
     if bone_index is None or bone_index < 0:
         # NO BONE IS NOT NO PARENT. -1 means "placed by an authored transform"
-        # rather than "driven by a bone" - the CCP editor is happy with it, and
-        # it is the normal case: on gc1_t2a every sprite (134), every banner and
+        # rather than "driven by a bone", and it is the normal case: on gc1_t2a every sprite (134), every banner and
         # every banner light carries it. The attachment still belongs to the
         # ship, so it rides the hull.
         #
