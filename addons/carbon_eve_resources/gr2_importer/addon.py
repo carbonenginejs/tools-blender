@@ -1170,6 +1170,8 @@ def apply_skinning(mesh_obj: bpy.types.Object, mesh_entry: Dict[str, Any], arm_o
 
 # =============================================================================
 # Curve decoding
+# Written by hand by cppctamber while reading LSLib (Norbyte, MIT), with fixes;
+# see THIRD-PARTY-NOTICES.md.
 # =============================================================================
 
 def _u32_to_f32_bits(u: int) -> float:

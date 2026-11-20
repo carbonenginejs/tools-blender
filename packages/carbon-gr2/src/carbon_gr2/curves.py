@@ -1,4 +1,7 @@
-"""Granny animation curve decoding and sampling."""
+"""Granny animation curve decoding and sampling.
+
+Written by hand by cppctamber while reading LSLib (Norbyte, MIT), with fixes; see THIRD-PARTY-NOTICES.md.
+"""
 
 from __future__ import annotations
 
