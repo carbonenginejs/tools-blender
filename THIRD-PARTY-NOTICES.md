@@ -102,13 +102,13 @@ SOFTWARE.
 
 ## Tangent-frame math - `packages/carbon-cmf/src/carbon_cmf/tangents.py`
 
-The shared pure-Python implementation of CMF's quaternion `PackedTangent` and
-angle-based `PackedTangentLegacy` packings follows Carbon's codecs in
-`src/cmf/tangents.cpp` of CarbonEngine's `mesh` repository
-(<https://github.com/carbonengine/mesh>, MIT, Copyright (c) 2026 Fenris
-Creations). The GR2 adapter delegates its legacy tangent expansion to the same
-utility. The full required MIT notice ships in
-`packages/carbon-cmf/THIRD-PARTY-NOTICES.md`.
+The shared pure-Python decoder for CMF's quaternion `PackedTangent` and
+angle-based `PackedTangentLegacy` packings was written from observed behaviour,
+before Carbon's source was published. It decodes to the same results as Carbon's
+codecs in `src/cmf/tangents.cpp` of CarbonEngine's `mesh` repository
+(<https://github.com/carbonengine/mesh>, MIT, Fenris Creations), but no code is
+ported from them. The GR2 adapter delegates its legacy tangent expansion to the
+same utility.
 
 ## Container, relocation, and type-tree reflection
 
