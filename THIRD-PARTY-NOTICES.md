@@ -102,16 +102,13 @@ SOFTWARE.
 
 ## Tangent-frame math - `packages/carbon-cmf/src/carbon_cmf/tangents.py`
 
-The packed tangent-frame math follows Fenris Creations (formerly CCP / CCP
-Games) EVE/Carbon behavior. The shared pure-Python implementation handles both
-CMF's quaternion `PackedTangent` and angle-based `PackedTangentLegacy`; the GR2
-adapter delegates its legacy tangent expansion to the same utility. It does
-not include copied shader source.
-
-If shader source is later copied, ported, or translated directly, update this
-notice with the exact upstream repository, file path, revision, copyright
-holders, license text or required notice location, and redistribution
-obligations before committing that work.
+The shared pure-Python implementation of CMF's quaternion `PackedTangent` and
+angle-based `PackedTangentLegacy` packings follows Carbon's codecs in
+`src/cmf/tangents.cpp` of CarbonEngine's `mesh` repository
+(<https://github.com/carbonengine/mesh>, MIT, Copyright (c) 2026 Fenris
+Creations). The GR2 adapter delegates its legacy tangent expansion to the same
+utility. The full required MIT notice ships in
+`packages/carbon-cmf/THIRD-PARTY-NOTICES.md`.
 
 ## Container, relocation, and type-tree reflection
 
