@@ -1,9 +1,12 @@
 # Third-party notices
 
-Written by hand by **cppctamber** for ccpwgl2 (`src/core/reader/granny/curves`) while reading
-[Norbyte/lslib](https://github.com/Norbyte/lslib) (`LSLib/Granny/Model/CurveData`), with fixes. The
-curve-format decoders, their D4n scale and offset tables and the knot-scale reconstruction follow
-LSLib's, so LSLib's copyright and permission notice apply:
+## Granny animation-curve decompression - `src/carbon_gr2/curves.py`
+
+**MIT.** Authored by **cppctamber**, written by hand while reading
+[Norbyte/lslib](https://github.com/Norbyte/lslib) (`LSLib/Granny/Model/CurveData`), with fixes. First
+written for ccpwgl2 (`src/core/reader/granny/curves`). The curve-format decoders, their D4n scale and
+offset tables and the knot-scale reconstruction follow LSLib's, so LSLib's copyright and permission
+notice apply:
 
 ```
 The MIT License (MIT)

@@ -71,10 +71,11 @@ replacement.
 
 ## Granny animation-curve decompression - `packages/carbon-gr2/src/carbon_gr2/curves.py`, `addons/carbon_eve_resources/gr2_importer/addon.py`
 
-Written by hand by **cppctamber** for ccpwgl2 (`src/core/reader/granny/curves`) while reading
-[Norbyte/lslib](https://github.com/Norbyte/lslib) (`LSLib/Granny/Model/CurveData`), with fixes. The
-curve-format decoders, their D4n scale and offset tables and the knot-scale reconstruction follow
-LSLib's, so LSLib's copyright and permission notice apply:
+**MIT.** Authored by **cppctamber**, written by hand while reading
+[Norbyte/lslib](https://github.com/Norbyte/lslib) (`LSLib/Granny/Model/CurveData`), with fixes. First
+written for ccpwgl2 (`src/core/reader/granny/curves`). The curve-format decoders, their D4n scale and
+offset tables and the knot-scale reconstruction follow LSLib's, so LSLib's copyright and permission
+notice apply:
 
 ```
 The MIT License (MIT)
